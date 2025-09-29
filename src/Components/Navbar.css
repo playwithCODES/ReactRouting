@@ -1,0 +1,19 @@
+ul{
+    list-style: none;
+    text-decoration: none;
+    display: flex;
+    gap: 40px;
+    padding-right: 20px;
+    background-color: beige;
+}
+ul li a{
+    text-decoration: none;
+    color: rgb(46, 168, 46);
+    
+}
+
+.active-link{
+    color: red;
+    /* border: 2px solid rgb(11, 56, 11); */
+    
+}
